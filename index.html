@@ -126,8 +126,8 @@
                 <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Xi'an, China</span></li>
                 <li><i class="fas fa-university" aria-hidden="true"></i><span>Xi'an Jiaotong University</span></li>
                 <li><a href="mailto:haoyuntang224@163.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a></li>
-                <li><a href="./Haoyun_Tang_CV.pdf?v=20261124b" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>CV (English)</span></a></li>
-                <li><a href="./唐浩云简历2026.pdf?v=20261124b" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>简历（中文）</span></a></li>
+                <li><a href="./Haoyun_Tang_CV.pdf?v=20261209a" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>CV (English)</span></a></li>
+                <li><a href="./唐浩云简历2026.pdf?v=20261209a" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>简历（中文）</span></a></li>
                 <li><a href="https://scholar.google.com/citations?hl=en&amp;user=ZO3FrU8AAAAJ&amp;view_op=list_works" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a></li>
                 <li><a href="https://github.com/HaoyunT" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
                 <li><a href="https://www.linkedin.com/in/haoyun-tang-262a3a422/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a></li>
@@ -369,17 +369,36 @@
                 <li class="project-item">
                     <div class="project-row">
                         <div class="project-thumb">
+                            <a href="./images/b601_pick_place.mp4" target="_blank" rel="noopener">
+                                <video class="project-img-fixed" src="./images/b601_pick_place.mp4" poster="./images/b601_pick_place_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="reBot B601-DM arm picking and placing a part"></video>
+                            </a>
+                        </div>
+                        <div class="project-info">
+                            <p style="margin: 0;">
+                                <span class="project-title">Show-Harness Pick-and-Place on reBot B601: Port and VLM Policy Fine-tuning</span>
+                                <span class="project-links-inline">[<a href="./images/b601_pick_place.mp4" target="_blank" rel="noopener">Demo</a>] [<a href="./images/b601_hardware_trial.mp4" target="_blank" rel="noopener">Hardware trial</a>]</span>
+                                <span class="project-keywords"><i>Keywords: Show-Harness, Qwen3.5-2B, LoRA, MuJoCo, Dual-View Perception, IK Execution</i></span>
+                                <span class="project-desc">
+                                    Ported the Show-Harness VLM agent to a 6-DoF reBot B601-DM arm with dual-view perception and IK execution, reaching 2/10 zero-shot real-robot successes; LoRA-tuning Qwen3.5-2B on 1,351 MuJoCo demonstration samples then grasped 3/3 and placed 2/3 in closed-loop simulation.
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </li>
+                <li class="project-item">
+                    <div class="project-row">
+                        <div class="project-thumb">
                             <a href="./images/tianjin_hackathon_3x.mp4" target="_blank" rel="noopener">
                                 <video class="project-img-fixed" src="./images/tianjin_hackathon_3x.mp4" poster="./images/tianjin_hackathon_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robot arm loading and unloading a welding fixture (3x speed)"></video>
                             </a>
                         </div>
                         <div class="project-info">
                             <p style="margin: 0;">
-                                <span class="project-title">Robotic Loading &amp; Unloading for a Welding Workstation (Tianjin Hackathon, Second Prize)</span>
+                                <span class="project-title">Dual-Station Loading &amp; Unloading for a Pre-Welding Workstation (Tianjin Hackathon, Second Prize)</span>
                                 <span class="project-links-inline">[<a href="./images/tianjin_hackathon_3x.mp4" target="_blank" rel="noopener">Demo</a>]</span>
-                                <span class="project-keywords"><i>Keywords: YOLOv8, RGB-D Localization, AnyGrasp, Hand&ndash;Eye Calibration, Peg-in-Hole, ROS 2</i></span>
+                                <span class="project-keywords"><i>Keywords: reBot B601-DM, YOLOv8, RGB-D Localization, AnyGrasp, Hand&ndash;Eye Calibration, Peg-in-Hole, Fixture Design, CAD Path Check, RGB Contour Matching, ROS 2</i></span>
                                 <span class="project-desc">
-                                    YOLOv8 detection and Orbbec depth localization of piled parts, zero-shot AnyGrasp 6-DoF grasps, and hand&ndash;eye calibration with coarse-to-fine IK alignment for peg-in-hole insertion onto the fixture pin, orchestrated by a ROS 2 state machine for automatic loading and unloading. (3&times; speed)
+                                    Dual-station loading and unloading for a pre-welding workstation on a reBot B601-DM arm: YOLOv8 detection and Orbbec depth localization of piled parts, zero-shot AnyGrasp 6-DoF grasps, and hand&ndash;eye calibration with coarse-to-fine IK alignment for peg-in-hole insertion onto the fixture pin, plus fixture design with CAD-checked clearance paths and RGB contour matching for scattered parts, orchestrated by a ROS 2 state machine. (3&times; speed)
                                 </span>
                             </p>
                         </div>
