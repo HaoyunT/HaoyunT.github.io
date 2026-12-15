@@ -274,3 +274,12 @@ body {
 
 /* visitor map under the sidebar links */
 
+
+/* ---------- news: fixed height, scroll for older items ---------- */
+.news-list {
+    max-height: 13.5em;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 0.6em !important;
+    scrollbar-width: thin;
+}
