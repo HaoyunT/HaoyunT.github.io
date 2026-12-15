@@ -247,3 +247,18 @@ function showNotification(message) {
         setTimeout(() => notification.remove(), 250);
     }, 2200);
 }
+
+// News list: hide the bottom fade and "scroll for more" hint once scrolled to the end
+(function () {
+    const list = document.querySelector('.news-list');
+    const hint = document.querySelector('.news-more');
+    if (!list) return;
+    const update = () => {
+        const atEnd = list.scrollTop + list.clientHeight >= list.scrollHeight - 4;
+        list.classList.toggle('at-end', atEnd);
+        if (hint) hint.classList.toggle('hidden', atEnd);
+    };
+    list.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+})();

@@ -280,6 +280,22 @@ body {
     max-height: 13.5em;
     overflow-y: auto;
     overscroll-behavior: contain;
-    padding-right: 0.6em !important;
-    scrollbar-width: thin;
+    padding-right: 0.8em !important;
+    margin-bottom: 0.2rem !important;
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
 }
+.news-list.at-end { -webkit-mask-image: none; mask-image: none; }
+@supports not selector(::-webkit-scrollbar) {
+    .news-list { scrollbar-width: thin; scrollbar-color: #b9c0c8 #eef1f4; }
+}
+.news-list::-webkit-scrollbar { width: 6px; }
+.news-list::-webkit-scrollbar-track { background: #eef1f4; border-radius: 3px; }
+.news-list::-webkit-scrollbar-thumb { background: #b9c0c8; border-radius: 3px; }
+.news-more {
+    font-size: 0.85em;
+    color: #8a939c;
+    margin: 0 0 1.2rem;
+    transition: opacity 0.2s;
+}
+.news-more.hidden { opacity: 0; }
